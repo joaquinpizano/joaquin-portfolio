@@ -33,14 +33,14 @@ export const projects = [
   },
   {
     slug: 'pharmaopt', name: 'PharmaOpt', number: '02', category: 'HEALTHCARE · SUPPLY ANALYTICS',
-    headline: 'Prioritizing pharmaceutical data for limited review capacity.',
-    summary: 'A research prototype combining pharmaceutical data, experimental ranking, and transparent review-allocation assumptions.',
-    technologies: ['Python', 'SQL / MySQL', 'Jupyter', 'Streamlit'],
-    problem: 'Pharmaceutical supply information is distributed across public records, while the capacity to review individual packages is limited. The research question is how to integrate that information and make review priorities explicit.',
-    importance: 'A useful analytical workflow must distinguish evidence, assumptions, and uncertainty. A ranking can help organize research without being mistaken for a verified shortage prediction.',
-    approach: 'I use Python, SQL/MySQL, and Jupyter to clean and validate historical FDA-linked information and CMS records, engineer features, compare experimental ranking models, and explore constrained review allocation in Streamlit. The historical 2025 study includes 221,667 pharmaceutical packages.',
+    headline: 'Which pharmaceutical packages should a team review first?',
+    summary: 'Explore 221,667 pharmaceutical packages, compare two experimental rankings and plan a review budget. Download selected packages and budget reports as CSVs.',
+    technologies: ['Next.js', 'TypeScript', 'Python', 'SQL'],
+    problem: 'If a team can review only 500 of 221,667 packages, how should it choose them? I compared two experimental ranking models using 96 historical FDA-linked event flags from 2025.',
+    importance: 'A flag records a historical event. It does not establish a current shortage. The rankings help organize a review queue and have not been validated for predicting shortages.',
+    approach: 'I used SQL to organize FDA and CMS records and Python to prepare the data and compare the models. I built the web app with Next.js and TypeScript so you can search by drug or package, switch models and see how budget, cost per review and team capacity change the size of the review queue.',
     status: 'Independent research prototype · 2025 study',
-    live: 'https://pharmaopt.streamlit.app/', repository: 'https://github.com/joaquinpizano/pharmaopt',
+    live: 'https://pharmaopt.vercel.app', legacy: 'https://pharmaopt.streamlit.app/', repository: 'https://github.com/joaquinpizano/pharmaopt',
   },
 ];
 export const experience = [

@@ -1,6 +1,6 @@
 # PharmaOpt — source notes
 
-This portfolio summary was checked against local project artifacts on November 11, 2026. It describes a research prototype, not an independently validated prediction or operational system.
+On December 16, 2026, the production API returned all 221,667 pharmaceutical package records across 4,434 pages. Comparison with the 2025 web dataset found zero record discrepancies. All 96 historical FDA-linked event flags matched under both models. This check verified data delivery. It did not validate shortage prediction.
 
 ## Corrected model comparison
 
@@ -30,4 +30,6 @@ Source: local `pharmaopt_dashboard.py`, Allocation Controls, and the user-confir
 The portfolio calculator additionally permits zero budget and zero team capacity to explore boundary scenarios. It does not load package records, run models, apply eligibility checks, or reproduce historical selections. Budget alone cannot determine which packages are selected.
 
 Project repository: https://github.com/joaquinpizano/pharmaopt
-Application: https://pharmaopt.streamlit.app/
+Web application: https://pharmaopt.vercel.app
+
+Legacy Streamlit application: https://pharmaopt.streamlit.app/
